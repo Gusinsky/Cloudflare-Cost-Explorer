@@ -49,10 +49,11 @@ export default {
       const accountId = env.CLOUDFLARE_ACCOUNT_ID;
       const query = `
         SELECT 
-          toDate(timestamp) AS date,
+          toDate(toDateTime(double1)) AS date,
           COUNT() AS count
-        FROM cloudflare_costs
+        FROM cloudflare_costs_v2
         WHERE index1 = '${accountId}'
+          AND double1 > 0
         GROUP BY date
         ORDER BY date DESC
         LIMIT 30

@@ -7,7 +7,7 @@
 	"analytics_engine_datasets": [
 		{
 			"binding": "COST_METRICS",
-			"dataset": "cloudflare_costs"
+			"dataset": "cloudflare_costs_v2"
 		}
 	],
 	"triggers": {

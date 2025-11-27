@@ -20,6 +20,10 @@ export const appRouter = t.router({
     .query(async ({ input, ctx }) => {
       const { startDate, endDate, products, groupBy } = input;
       const accountId = ctx.env.CLOUDFLARE_ACCOUNT_ID;
+      
+      // Convert date strings to Unix timestamps for comparison
+      const startTimestamp = Math.floor(new Date(startDate).getTime() / 1000);
+      const endTimestamp = Math.floor(new Date(endDate).getTime() / 1000);
 
       // Build SQL query for Analytics Engine
       let productFilter = '';
@@ -28,24 +32,34 @@ export const appRouter = t.router({
         productFilter = `AND blob1 IN (${productList})`;
       }
 
-      // Determine date grouping function
-      const dateGroupMap = {
-        day: 'toDate(timestamp)',
-        week: 'toMonday(timestamp)',
-        month: 'toStartOfMonth(timestamp)',
-      };
+      // Determine date grouping
+      // For week: group by ISO week (Monday as first day)
+      // For month: group by year-month
+      let dateSelect = '';
+      
+      if (groupBy === 'day') {
+        dateSelect = 'toDate(toDateTime(double1)) AS date';
+      } else if (groupBy === 'week') {
+        // Group by ISO week: subtract seconds to get to Monday (day 1)
+        // toDayOfWeek returns 1=Monday, 7=Sunday
+        dateSelect = 'toDate(toDateTime(double1 - ((toDayOfWeek(toDateTime(double1)) - 1) * 86400))) AS date';
+      } else if (groupBy === 'month') {
+        // Group by first day of month
+        dateSelect = "toDate(concat(formatDateTime(toDateTime(double1), '%Y-%m'), '-01')) AS date";
+      }
 
       const query = `
         SELECT 
-          ${dateGroupMap[groupBy]} AS date,
+          ${dateSelect},
           blob1 AS product,
           blob2 AS service_type,
-          SUM(_sample_interval * double1) / SUM(_sample_interval) AS total_cost,
-          SUM(_sample_interval * double2) / SUM(_sample_interval) AS total_usage
-        FROM cloudflare_costs
+          SUM(double2) AS total_cost,
+          SUM(double3) AS total_usage
+        FROM cloudflare_costs_v2
         WHERE index1 = '${accountId}'
-          AND timestamp >= toDateTime('${startDate}')
-          AND timestamp < toDateTime('${endDate}')
+          AND double1 > 0
+          AND double1 >= ${startTimestamp}
+          AND double1 < ${endTimestamp}
           ${productFilter}
         GROUP BY date, product, service_type
         ORDER BY date DESC, total_cost DESC
@@ -71,7 +85,11 @@ export const appRouter = t.router({
       );
 
       if (!response.ok) {
-        throw new Error(`Analytics Engine query failed: ${response.statusText}`);
+        const errorText = await response.text();
+        console.error('getCostMetrics query failed:', response.status, response.statusText);
+        console.error('Error body:', errorText);
+        console.error('Query was:', query);
+        throw new Error(`Analytics Engine query failed: ${response.statusText} - ${errorText}`);
       }
 
       const data = await response.json<{
@@ -98,16 +116,21 @@ export const appRouter = t.router({
     .query(async ({ input, ctx }) => {
       const { startDate, endDate } = input;
       const accountId = ctx.env.CLOUDFLARE_ACCOUNT_ID;
+      
+      // Convert date strings to Unix timestamps for comparison
+      const startTimestamp = Math.floor(new Date(startDate).getTime() / 1000);
+      const endTimestamp = Math.floor(new Date(endDate).getTime() / 1000);
 
       const query = `
         SELECT 
           blob1 AS product,
-          SUM(_sample_interval * double1) / SUM(_sample_interval) AS total_cost,
-          SUM(_sample_interval * double2) / SUM(_sample_interval) AS total_usage
-        FROM cloudflare_costs
+          SUM(double2) AS total_cost,
+          SUM(double3) AS total_usage
+        FROM cloudflare_costs_v2
         WHERE index1 = '${accountId}'
-          AND timestamp >= toDateTime('${startDate}')
-          AND timestamp < toDateTime('${endDate}')
+          AND double1 > 0
+          AND double1 >= ${startTimestamp}
+          AND double1 < ${endTimestamp}
         GROUP BY product
         ORDER BY total_cost DESC
         FORMAT JSON
@@ -131,6 +154,9 @@ export const appRouter = t.router({
       );
 
       if (!response.ok) {
+        const errorText = await response.text();
+        console.error('getCostSummary query failed:', errorText);
+        console.error('Query was:', query);
         throw new Error(`Analytics Engine query failed: ${response.statusText}`);
       }
 
@@ -150,9 +176,11 @@ export const appRouter = t.router({
     const accountId = ctx.env.CLOUDFLARE_ACCOUNT_ID;
 
     const query = `
-      SELECT DISTINCT blob1 AS product
-      FROM cloudflare_costs
+      SELECT blob1 AS product
+      FROM cloudflare_costs_v2
       WHERE index1 = '${accountId}'
+        AND double1 > 0
+      GROUP BY product
       ORDER BY product
       FORMAT JSON
     `;
@@ -175,6 +203,9 @@ export const appRouter = t.router({
     );
 
     if (!response.ok) {
+      const errorText = await response.text();
+      console.error('getProducts query failed:', errorText);
+      console.error('Query was:', query);
       throw new Error(`Analytics Engine query failed: ${response.statusText}`);
     }
 

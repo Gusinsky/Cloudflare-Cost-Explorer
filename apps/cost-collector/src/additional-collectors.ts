@@ -116,6 +116,12 @@ export function updatePricing(newPricing: typeof PRICING) {
   PRICING = newPricing;
 }
 
+// Helper function to convert date string to Unix timestamp
+function dateToUnixTimestamp(dateString: string): number {
+  const date = new Date(dateString + 'T00:00:00Z');
+  return Math.floor(date.getTime() / 1000);
+}
+
 // Core product collectors (Workers, KV, Durable Objects)
 
 export async function collectWorkersMetrics(
@@ -186,11 +192,12 @@ export async function collectWorkersMetrics(
   for (const metric of metrics) {
     const requests = metric.sum.requests;
     const cost = requests * PRICING.Workers.requests;
+    const timestamp = dateToUnixTimestamp(metric.dimensions.date);
 
     env.COST_METRICS.writeDataPoint({
       indexes: [accountId],
       blobs: ['Workers', 'compute'],
-      doubles: [cost, requests],
+      doubles: [timestamp, cost, requests],
     });
   }
 
@@ -259,6 +266,7 @@ export async function collectKVMetrics(
   for (const metric of metrics) {
     const requests = metric.sum.requests;
     const actionType = metric.dimensions.actionType.toLowerCase();
+    const timestamp = dateToUnixTimestamp(metric.dimensions.date);
 
     let cost = 0;
     if (actionType === 'read') {
@@ -274,7 +282,7 @@ export async function collectKVMetrics(
     env.COST_METRICS.writeDataPoint({
       indexes: [accountId],
       blobs: ['KV', actionType],
-      doubles: [cost, requests],
+      doubles: [timestamp, cost, requests],
     });
   }
 
@@ -343,11 +351,12 @@ export async function collectDurableObjectsMetrics(
   for (const metric of metrics) {
     const requests = metric.sum.requests;
     const cost = requests * PRICING['Durable Objects'].requests;
+    const timestamp = dateToUnixTimestamp(metric.dimensions.date);
 
     env.COST_METRICS.writeDataPoint({
       indexes: [accountId],
       blobs: ['Durable Objects', 'requests'],
-      doubles: [cost, requests],
+      doubles: [timestamp, cost, requests],
     });
   }
 
@@ -423,19 +432,21 @@ export async function collectD1Metrics(
       
       if (rowsRead > 0) {
         const readCost = rowsRead * PRICING.D1.rowsRead;
+        const timestamp = dateToUnixTimestamp(metric.dimensions.date);
         env.COST_METRICS.writeDataPoint({
           indexes: [accountId],
           blobs: ['D1', 'rows_read'],
-          doubles: [readCost, rowsRead],
+          doubles: [timestamp, readCost, rowsRead],
         });
       }
 
       if (rowsWritten > 0) {
         const writeCost = rowsWritten * PRICING.D1.rowsWritten;
+        const timestamp = dateToUnixTimestamp(metric.dimensions.date);
         env.COST_METRICS.writeDataPoint({
           indexes: [accountId],
           blobs: ['D1', 'rows_written'],
-          doubles: [writeCost, rowsWritten],
+          doubles: [timestamp, writeCost, rowsWritten],
         });
       }
     }
@@ -520,10 +531,11 @@ export async function collectR2Metrics(
         cost = requests * PRICING.R2.classBOperations;
       }
 
+      const timestamp = dateToUnixTimestamp(metric.dimensions.date);
       env.COST_METRICS.writeDataPoint({
         indexes: [accountId],
         blobs: ['R2', actionType],
-        doubles: [cost, requests],
+        doubles: [timestamp, cost, requests],
       });
     }
 
@@ -596,11 +608,12 @@ export async function collectQueuesMetrics(
     for (const metric of metrics) {
       const operations = metric.sum.operations || 0;
       const cost = operations * PRICING.Queues.operations;
+      const timestamp = dateToUnixTimestamp(metric.dimensions.date);
 
       env.COST_METRICS.writeDataPoint({
         indexes: [accountId],
         blobs: ['Queues', 'operations'],
-        doubles: [cost, operations],
+        doubles: [timestamp, cost, operations],
       });
     }
 
@@ -674,11 +687,12 @@ export async function collectAIMetrics(
       const requests = metric.sum.requests || 0;
       // Rough estimate - actual cost depends on model and neurons used
       const cost = requests * PRICING.AI.neurons;
+      const timestamp = dateToUnixTimestamp(metric.dimensions.date);
 
       env.COST_METRICS.writeDataPoint({
         indexes: [accountId],
         blobs: ['AI', 'inference'],
-        doubles: [cost, requests],
+        doubles: [timestamp, cost, requests],
       });
     }
 
@@ -751,11 +765,12 @@ export async function collectLoadBalancerMetrics(
     for (const metric of metrics) {
       const requests = metric.sum.requests || 0;
       const cost = requests * PRICING.LoadBalancer.requests;
+      const timestamp = dateToUnixTimestamp(metric.dimensions.date);
 
       env.COST_METRICS.writeDataPoint({
         indexes: [accountId],
         blobs: ['Load Balancer', 'requests'],
-        doubles: [cost, requests],
+        doubles: [timestamp, cost, requests],
       });
     }
 
@@ -828,11 +843,12 @@ export async function collectDNSMetrics(
     for (const metric of metrics) {
       const queries = metric.sum.queryCount || 0;
       const cost = queries * PRICING.DNS.queries;
+      const timestamp = dateToUnixTimestamp(metric.dimensions.date);
 
       env.COST_METRICS.writeDataPoint({
         indexes: [accountId],
         blobs: ['DNS', 'queries'],
-        doubles: [cost, queries],
+        doubles: [timestamp, cost, queries],
       });
     }
 
@@ -905,11 +921,12 @@ export async function collectPagesMetrics(
     for (const metric of metrics) {
       const requests = metric.sum.requests || 0;
       const cost = requests * PRICING.Pages.requests;
+      const timestamp = dateToUnixTimestamp(metric.dimensions.date);
 
       env.COST_METRICS.writeDataPoint({
         indexes: [accountId],
         blobs: ['Pages', 'requests'],
-        doubles: [cost, requests],
+        doubles: [timestamp, cost, requests],
       });
     }
 
@@ -957,14 +974,16 @@ export async function collectSSLMetrics(
     if (hostnameCount > 0) {
       // Calculate monthly cost (prorated for the time period)
       const cost = hostnameCount * PRICING.SSL.customHostnames;
+      const date = customEndDate || new Date();
+      const timestamp = Math.floor(date.getTime() / 1000);
 
       env.COST_METRICS.writeDataPoint({
         indexes: [accountId],
         blobs: ['SSL', 'custom_hostnames'],
-        doubles: [cost, hostnameCount],
+        doubles: [timestamp, cost, hostnameCount],
       });
 
-      console.log(`Wrote SSL metrics: ${hostnameCount} custom hostnames`);
+      console.log(`Wrote SSL metrics: ${hostnameCount} custom hostnames at ${timestamp}`);
     }
   } catch (error) {
     console.log('SSL collection skipped:', error);
@@ -1009,11 +1028,13 @@ export async function collectZonesMetrics(
     if (zoneCount > 0) {
       // Calculate monthly cost (prorated for the time period)
       const cost = zoneCount * PRICING.Zones.enterprise;
+      const date = customEndDate || new Date();
+      const timestamp = Math.floor(date.getTime() / 1000);
 
       env.COST_METRICS.writeDataPoint({
         indexes: [accountId],
         blobs: ['Zones', 'enterprise'],
-        doubles: [cost, zoneCount],
+        doubles: [timestamp, cost, zoneCount],
       });
 
       console.log(`Wrote Zones metrics: ${zoneCount} zones`);
