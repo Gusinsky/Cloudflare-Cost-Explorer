@@ -1,0 +1,32 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "cost-collector",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-06-17",
+	"account_id": "a1817b7a8d1b57fc74821b69aa0c440f",
+	"analytics_engine_datasets": [
+		{
+			"binding": "COST_METRICS",
+			"dataset": "cloudflare_costs"
+		}
+	],
+	"triggers": {
+		"crons": [
+			"0 */6 * * *"
+		]
+	},
+	"vars": {
+		"CLOUDFLARE_ACCOUNT_ID": "a1817b7a8d1b57fc74821b69aa0c440f"
+	},
+	"observability": {
+		"enabled": true,
+		"head_sampling_rate": 1
+	},
+	"kv_namespaces": [
+		{
+			"binding": "PRICING_CONFIG",
+			"id": "5e810a16d37e47979c4a9d0e05fa3e14",
+			"remote": true
+		}
+	]
+}

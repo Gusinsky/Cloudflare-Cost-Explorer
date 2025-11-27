@@ -1,0 +1,15 @@
+{
+  "name": "cost-explorer-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter cost-explorer run dev",
+    "dev:collector": "pnpm --filter cost-collector run dev",
+    "build": "pnpm --filter cost-explorer run build",
+    "deploy": "pnpm --filter cost-explorer run deploy",
+    "cf-typegen": "pnpm --filter cost-explorer run cf-typegen"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

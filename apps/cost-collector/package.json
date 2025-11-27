@@ -1,0 +1,29 @@
+{
+  "name": "cost-collector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "cloudflare": {
+    "bindings": {
+      "CLOUDFLARE_API_TOKEN": {
+        "description": "Your Cloudflare API token with **Analytics:Read** permissions. Create one at [Cloudflare Dashboard > API Tokens](https://dash.cloudflare.com/profile/api-tokens)"
+      },
+      "CLOUDFLARE_ACCOUNT_ID": {
+        "description": "Your Cloudflare Account ID. Find it in the Cloudflare dashboard sidebar or at the bottom of any Workers page."
+      }
+    }
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "cf-typegen": "wrangler types --env-interface Env"
+  },
+  "dependencies": {
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250115.0",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.30.0"
+  }
+}

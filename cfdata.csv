@@ -1,0 +1,302 @@
+﻿Analytics,0bab81160e8db859b188d1d4ae3ed111,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,August-25
+CMP Welcome,d57ee68ee3a0b4e20eb68636a8fc2013,CDN - Data Transfer,TB,0.000001254724,$14.50,$0.00,August-25
+CMP Welcome,d57ee68ee3a0b4e20eb68636a8fc2013,CDN Requests,MM,0.001058000000,$0.13,$0.00,August-25
+CMP Welcome,d57ee68ee3a0b4e20eb68636a8fc2013,Workers standard,MM,0.001220000000,$0.24,$0.00,August-25
+Common Infrastructure,c78fffa1c891319c48494bca14c7ae0b,Enterprise primary,Zones,12.000000000000,$3.00,$36.00,August-25
+Common Infrastructure,c78fffa1c891319c48494bca14c7ae0b,CDN - Data Transfer,TB,9.678478857735,$14.50,$140.34,August-25
+Common Infrastructure,c78fffa1c891319c48494bca14c7ae0b,CDN Requests,MM,78.232812000000,$0.13,$10.17,August-25
+ContentRecs,8c97a39ff9ed84137a626190ad841b87,Enterprise primary,Zones,10.000000000000,$3.00,$30.00,August-25
+ContentRecs,8c97a39ff9ed84137a626190ad841b87,CDN - Data Transfer,TB,0.727642433121,$14.50,$10.55,August-25
+ContentRecs,8c97a39ff9ed84137a626190ad841b87,CDN Requests,MM,535.214815000000,$0.13,$69.58,August-25
+Corporate Optimizely,84df60baba8c96dc494bbb2a898de619,Enterprise primary,Zones,12.000000000000,$3.00,$36.00,August-25
+Corporate Optimizely,84df60baba8c96dc494bbb2a898de619,CDN - Data Transfer,TB,0.035928329586,$14.50,$0.52,August-25
+Corporate Optimizely,84df60baba8c96dc494bbb2a898de619,CDN Requests,MM,3.557931000000,$0.13,$0.46,August-25
+B2B,32899f63690b0f5220fdabb03f659394,SSL Hostnames,Custom Hostnames,1.000000000000,$1.50,$1.50,August-25
+B2B,32899f63690b0f5220fdabb03f659394,Enterprise primary,Zones,304.000000000000,$3.00,$912.00,August-25
+B2B,32899f63690b0f5220fdabb03f659394,CDN - Data Transfer,TB,74.808472842228,$14.50,"$1,084.72",August-25
+B2B,32899f63690b0f5220fdabb03f659394,CDN Requests,MM,3160.500254000000,$0.13,$410.87,August-25
+B2B,32899f63690b0f5220fdabb03f659394,Workers standard,MM,0.001510000000,$0.24,$0.00,August-25
+Corporate fEpi,c627592bc8f61f615968694654c6e748,Enterprise primary,Zones,5.000000000000,$3.00,$15.00,August-25
+Corporate fEpi,c627592bc8f61f615968694654c6e748,CDN - Data Transfer,TB,0.000051688430,$14.50,$0.00,August-25
+Corporate fEpi,c627592bc8f61f615968694654c6e748,CDN Requests,MM,0.103593000000,$0.13,$0.01,August-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,Enterprise primary,Zones,16.000000000000,$3.00,$48.00,August-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,CDN - Data Transfer,TB,0.228211209796,$14.50,$3.31,August-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,CDN Requests,MM,6.727079000000,$0.13,$0.87,August-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,Workers standard,MM,7.020000000000,$0.24,$1.65,August-25
+DXP Customers DevTest,afd99d0ecc475ffae5552128e165f821,Enterprise primary,Zones,2.000000000000,$3.00,$6.00,August-25
+DXP Customers DevTest,afd99d0ecc475ffae5552128e165f821,CDN - Data Transfer,TB,0.001143096527,$14.50,$0.02,August-25
+DXP Customers DevTest,afd99d0ecc475ffae5552128e165f821,CDN Requests,MM,0.579741000000,$0.13,$0.08,August-25
+DXP Data Localisation Suite Customer(s) account,2b28343df8e738fb287a1cb5408f43b7,CDN - Data Transfer,TB,0.000000074967,$14.50,$0.00,August-25
+DXP Data Localisation Suite Customer(s) account,2b28343df8e738fb287a1cb5408f43b7,CDN Requests,MM,0.000028000000,$0.13,$0.00,August-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,Enterprise primary,Zones,7.000000000000,$3.00,$21.00,August-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,CDN - Data Transfer,TB,3.606273162596,$14.50,$52.29,August-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,CDN Requests,MM,1347.563958000000,$0.13,$175.18,August-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,Workers standard,MM,1336.300000000000,$0.24,$314.03,August-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,KV Reads,MM,433.094330000000,$0.26,$113.47,August-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,Workers KV writes,MM,4.782970000000,$3.82,$18.29,August-25
+CSX,c81616de6f3c2e87e347014b08e57232,Enterprise primary,Zones,6.000000000000,$3.00,$18.00,August-25
+CSX,c81616de6f3c2e87e347014b08e57232,CDN - Data Transfer,TB,0.891539136822,$14.50,$12.93,August-25
+CSX,c81616de6f3c2e87e347014b08e57232,CDN Requests,MM,11.107060000000,$0.13,$1.44,August-25
+CSX,c81616de6f3c2e87e347014b08e57232,Workers standard,MM,0.002380000000,$0.24,$0.00,August-25
+DXP Data Localization Suite DevTest,5d97eeb332ac0f178d38ac42c41c466d,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,August-25
+DXP Data Localization Suite DevTest,5d97eeb332ac0f178d38ac42c41c466d,CDN - Data Transfer,TB,0.000008568979,$14.50,$0.00,August-25
+DXP Data Localization Suite DevTest,5d97eeb332ac0f178d38ac42c41c466d,CDN Requests,MM,0.001379000000,$0.13,$0.00,August-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,SSL Hostnames,Custom Hostnames,5.000000000000,$1.50,$7.50,August-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,Enterprise primary,Zones,22.000000000000,$3.00,$66.00,August-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,CDN - Data Transfer,TB,2.384259964111,$14.50,$34.57,August-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,CDN Requests,MM,86.727945000000,$0.13,$11.27,August-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,Workers standard,MM,0.164600000000,$0.24,$0.04,August-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,KV Reads,MM,0.084498000000,$0.26,$0.02,August-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,Workers KV writes,MM,0.001037000000,$3.82,$0.00,August-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,SSL Hostnames,Custom Hostnames,321.000000000000,$1.50,$481.50,August-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,Enterprise primary,Zones,122.000000000000,$3.00,$366.00,August-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,CDN - Data Transfer,TB,0.014345118661,$14.50,$0.21,August-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,CDN Requests,MM,6.410147000000,$0.13,$0.83,August-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,Workers standard,MM,0.048400000000,$0.24,$0.01,August-25
+DXP PAAS,14c520287c8212acb19190f47544069f,SSL Hostnames,Custom Hostnames,11785.000000000000,$1.50,"$17,677.50",August-25
+DXP PAAS,14c520287c8212acb19190f47544069f,Enterprise primary,Zones,11.000000000000,$3.00,$33.00,August-25
+DXP PAAS,14c520287c8212acb19190f47544069f,CDN - Data Transfer,TB,5.040082855774,$14.50,$73.08,August-25
+DXP PAAS,14c520287c8212acb19190f47544069f,CDN Requests,MM,943.579572000000,$0.13,$122.67,August-25
+DXP PAAS,14c520287c8212acb19190f47544069f,Workers standard,MM,851.070000000000,$0.24,$200.00,August-25
+Experimentation App 2,cfc3a4bfdb85aa1be809149dba710b9e,CDN - Data Transfer,TB,0.000000083472,$14.50,$0.00,August-25
+Experimentation App 2,cfc3a4bfdb85aa1be809149dba710b9e,CDN Requests,MM,0.000023000000,$0.13,$0.00,August-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,SSL Hostnames,Custom Hostnames,2.000000000000,$1.50,$3.00,August-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,August-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,CDN - Data Transfer,TB,0.000214028511,$14.50,$0.00,August-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,CDN Requests,MM,0.067145000000,$0.13,$0.01,August-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,Workers standard,MM,0.057650000000,$0.24,$0.01,August-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,KV Reads,MM,0.053248000000,$0.26,$0.01,August-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,Workers KV writes,MM,0.000173000000,$3.82,$0.00,August-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,SSL Hostnames,Custom Hostnames,20.000000000000,$1.50,$30.00,August-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,Enterprise primary,Zones,77.000000000000,$3.00,$231.00,August-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,Load balancer,Load balance,1.000000000000,$60.50,$60.50,August-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,CDN - Data Transfer,TB,2418.097964531550,$14.50,"$35,062.42",August-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,CDN Requests,MM,209361.991987000000,$0.13,"$27,217.06",August-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,Workers standard,MM,22751.920000000000,$0.24,"$5,346.70",August-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,KV Reads,MM,0.002111000000,$0.26,$0.00,August-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,Workers KV writes,MM,0.000055000000,$3.82,$0.00,August-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,Enterprise primary,Zones,3.000000000000,$3.00,$9.00,August-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,CDN - Data Transfer,TB,2.739416165815,$14.50,$39.72,August-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,CDN Requests,MM,46.220690000000,$0.13,$6.01,August-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,Workers standard,MM,45.421680000000,$0.24,$10.67,August-25
+Experimentation Performance Edge Staging,01be8355bb4938473d3180a7dfbe02a3,CDN - Data Transfer,TB,0.000003402848,$14.50,$0.00,August-25
+Experimentation Performance Edge Staging,01be8355bb4938473d3180a7dfbe02a3,CDN Requests,MM,0.003909000000,$0.13,$0.00,August-25
+Experimentation Performance Edge Staging,01be8355bb4938473d3180a7dfbe02a3,Workers standard,MM,0.004400000000,$0.24,$0.00,August-25
+Experimentation Performance Edge Staging,01be8355bb4938473d3180a7dfbe02a3,Workers KV writes,MM,0.000003000000,$3.82,$0.00,August-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,August-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,CDN - Data Transfer,TB,0.596117520388,$14.50,$8.64,August-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,CDN Requests,MM,2.372623000000,$0.13,$0.31,August-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,Workers standard,MM,2.366210000000,$0.24,$0.56,August-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,August-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,CDN - Data Transfer,TB,9.289263167765,$14.50,$134.69,August-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,CDN Requests,MM,392.697825000000,$0.13,$51.05,August-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,Workers standard,MM,314.400000000000,$0.24,$73.88,August-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,Enterprise primary,Zones,4.000000000000,$3.00,$12.00,August-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,Load balancer,Load balance,2.000000000000,$60.50,$121.00,August-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,CDN - Data Transfer,TB,0.334426506668,$14.50,$4.85,August-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,CDN Requests,MM,29.509394000000,$0.13,$3.84,August-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,Workers standard,MM,0.002840000000,$0.24,$0.00,August-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,KV Reads,MM,0.000341000000,$0.26,$0.00,August-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,Workers KV writes,MM,0.000014000000,$3.82,$0.00,August-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,SSL Hostnames,Custom Hostnames,158.000000000000,$1.50,$237.00,August-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,August-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,CDN - Data Transfer,TB,11.707699223985,$14.50,$169.76,August-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,CDN Requests,MM,976.380124000000,$0.13,$126.93,August-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,Workers standard,MM,962.004000000000,$0.24,$226.07,August-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,KV Reads,MM,3.902300000000,$0.26,$1.02,August-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,Workers KV writes,MM,5484.970730000000,$3.82,"$20,974.53",August-25
+Managed Services,dbf94c226cacddf0db786cd7557c334d,Enterprise primary,Zones,37.000000000000,$3.00,$111.00,August-25
+Managed Services,dbf94c226cacddf0db786cd7557c334d,CDN - Data Transfer,TB,6.276144140307,$14.50,$91.00,August-25
+Managed Services,dbf94c226cacddf0db786cd7557c334d,CDN Requests,MM,119.243336000000,$0.13,$15.50,August-25
+ODP,1895a1309c9c178cbaa170c8bf4f5c3c,Enterprise primary,Zones,3.000000000000,$3.00,$9.00,August-25
+ODP,1895a1309c9c178cbaa170c8bf4f5c3c,CDN - Data Transfer,TB,0.000000300746,$14.50,$0.00,August-25
+ODP,1895a1309c9c178cbaa170c8bf4f5c3c,CDN Requests,MM,0.000049000000,$0.13,$0.00,August-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,Enterprise primary,Zones,2.000000000000,$3.00,$6.00,August-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,CDN - Data Transfer,TB,26.805418429133,$14.50,$388.68,August-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,CDN Requests,MM,1878.783391000000,$0.13,$244.24,August-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,Workers standard,MM,1879.370000000000,$0.24,$441.65,August-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,KV Reads,MM,3851.882610000000,$0.26,"$1,009.19",August-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,Workers KV writes,MM,0.042450000000,$3.82,$0.16,August-25
+Opal,d5ee1e4e40fd3902f53826ab9275a5c3,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,August-25
+Find,336bc65e3d41d88d727bba7b65814676,Enterprise primary,Zones,11.000000000000,$3.00,$33.00,August-25
+Find,336bc65e3d41d88d727bba7b65814676,CDN - Data Transfer,TB,3.066262181056,$14.50,$44.46,August-25
+Find,336bc65e3d41d88d727bba7b65814676,CDN Requests,MM,829.730438000000,$0.13,$107.86,August-25
+Find,336bc65e3d41d88d727bba7b65814676,Workers standard,MM,5397.881000000000,$0.24,"$1,268.50",August-25
+Find,336bc65e3d41d88d727bba7b65814676,KV Reads,MM,0.265406000000,$0.26,$0.07,August-25
+Find,336bc65e3d41d88d727bba7b65814676,Workers KV writes,MM,0.004708000000,$3.82,$0.02,August-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,Enterprise primary,Zones,11.000000000000,$3.00,$33.00,August-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,CDN - Data Transfer,TB,36.779965014290,$14.50,$533.31,August-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,CDN Requests,MM,4204.704332000000,$0.13,$546.61,August-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,Workers standard,MM,4193.949360000000,$0.24,$985.58,August-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,KV Reads,MM,5107.263950000000,$0.26,"$1,338.10",August-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,Workers KV writes,MM,0.031870000000,$3.82,$0.12,August-25
+DXP Customers,704f203b6ac1e0ffb5c6d8b6fc20ba71,SSL Hostnames,Custom Hostnames,14589.000000000000,$1.50,"$21,883.50",August-25
+DXP Customers,704f203b6ac1e0ffb5c6d8b6fc20ba71,Enterprise primary,Zones,12752.000000000000,$3.00,"$38,256.00",August-25
+DXP Customers,704f203b6ac1e0ffb5c6d8b6fc20ba71,Workers standard,MM,3.689760000000,$0.24,$0.87,August-25
+CMP Welcome,d57ee68ee3a0b4e20eb68636a8fc2013,CDN - Data Transfer,TB,0.000002632893,$14.50,$0.00,September-25
+CMP Welcome,d57ee68ee3a0b4e20eb68636a8fc2013,CDN Requests,MM,0.000402000000,$0.13,$0.00,September-25
+CMP Welcome,d57ee68ee3a0b4e20eb68636a8fc2013,DNS - Requests,MM,0.003100000000,$0.07,$0.00,September-25
+CMP Welcome,d57ee68ee3a0b4e20eb68636a8fc2013,Workers standard,MM,0.000355000000,$0.24,$0.00,September-25
+Analytics,0bab81160e8db859b188d1d4ae3ed111,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,September-25
+ContentRecs,8c97a39ff9ed84137a626190ad841b87,Enterprise primary,Zones,10.000000000000,$3.00,$30.00,September-25
+ContentRecs,8c97a39ff9ed84137a626190ad841b87,CDN - Data Transfer,TB,0.750796835909,$14.50,$10.89,September-25
+ContentRecs,8c97a39ff9ed84137a626190ad841b87,CDN Requests,MM,527.282872000000,$0.13,$68.55,September-25
+ContentRecs,8c97a39ff9ed84137a626190ad841b87,DNS - Requests,MM,773.144440000000,$0.07,$54.12,September-25
+Common Infrastructure,c78fffa1c891319c48494bca14c7ae0b,Enterprise primary,Zones,12.000000000000,$3.00,$36.00,September-25
+Common Infrastructure,c78fffa1c891319c48494bca14c7ae0b,CDN - Data Transfer,TB,10.930404514449,$14.50,$158.49,September-25
+Common Infrastructure,c78fffa1c891319c48494bca14c7ae0b,CDN Requests,MM,87.555104000000,$0.13,$11.38,September-25
+Common Infrastructure,c78fffa1c891319c48494bca14c7ae0b,DNS - Requests,MM,8.136500000000,$0.07,$0.57,September-25
+B2B,32899f63690b0f5220fdabb03f659394,SSL Hostnames,Custom Hostnames,1.000000000000,$1.50,$1.50,September-25
+B2B,32899f63690b0f5220fdabb03f659394,Enterprise primary,Zones,304.000000000000,$3.00,$912.00,September-25
+B2B,32899f63690b0f5220fdabb03f659394,CDN - Data Transfer,TB,77.286095358540,$14.50,"$1,120.65",September-25
+B2B,32899f63690b0f5220fdabb03f659394,CDN Requests,MM,3146.243209000000,$0.13,$409.01,September-25
+B2B,32899f63690b0f5220fdabb03f659394,DNS - Requests,MM,266.889360000000,$0.07,$18.68,September-25
+B2B,32899f63690b0f5220fdabb03f659394,Workers standard,MM,0.002280000000,$0.24,$0.00,September-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,Enterprise primary,Zones,16.000000000000,$3.00,$48.00,September-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,CDN - Data Transfer,TB,0.250729910374,$14.50,$3.64,September-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,CDN Requests,MM,7.234007000000,$0.13,$0.94,September-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,DNS - Requests,MM,86.720800000000,$0.07,$6.07,September-25
+Campaign,dafcce107fea4e1e432aa85e50c383e0,Workers standard,MM,7.396000000000,$0.24,$1.74,September-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,Enterprise primary,Zones,7.000000000000,$3.00,$21.00,September-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,CDN - Data Transfer,TB,3.757963766708,$14.50,$54.49,September-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,CDN Requests,MM,1376.124488000000,$0.13,$178.90,September-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,DNS - Requests,MM,46.021300000000,$0.07,$3.22,September-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,Workers standard,MM,1369.000000000000,$0.24,$321.71,September-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,KV Reads,MM,467.751670000000,$0.26,$122.55,September-25
+API Gateway,d13b7cf8c6c28b39a8735530c9c6fac2,Workers KV writes,MM,4.347330000000,$3.82,$16.62,September-25
+Corporate Optimizely,84df60baba8c96dc494bbb2a898de619,Enterprise primary,Zones,12.000000000000,$3.00,$36.00,September-25
+Corporate Optimizely,84df60baba8c96dc494bbb2a898de619,CDN - Data Transfer,TB,0.046879827504,$14.50,$0.68,September-25
+Corporate Optimizely,84df60baba8c96dc494bbb2a898de619,CDN Requests,MM,5.825727000000,$0.13,$0.76,September-25
+Corporate Optimizely,84df60baba8c96dc494bbb2a898de619,DNS - Requests,MM,6242.955000000000,$0.07,$437.01,September-25
+Corporate fEpi,c627592bc8f61f615968694654c6e748,Enterprise primary,Zones,5.000000000000,$3.00,$15.00,September-25
+Corporate fEpi,c627592bc8f61f615968694654c6e748,CDN - Data Transfer,TB,0.000031769230,$14.50,$0.00,September-25
+Corporate fEpi,c627592bc8f61f615968694654c6e748,CDN Requests,MM,0.067636000000,$0.13,$0.01,September-25
+Corporate fEpi,c627592bc8f61f615968694654c6e748,DNS - Requests,MM,0.598100000000,$0.07,$0.04,September-25
+DXP Customers DevTest,afd99d0ecc475ffae5552128e165f821,Enterprise primary,Zones,2.000000000000,$3.00,$6.00,September-25
+DXP Customers DevTest,afd99d0ecc475ffae5552128e165f821,CDN - Data Transfer,TB,0.001438301226,$14.50,$0.02,September-25
+DXP Customers DevTest,afd99d0ecc475ffae5552128e165f821,CDN Requests,MM,0.708865000000,$0.13,$0.09,September-25
+DXP Customers DevTest,afd99d0ecc475ffae5552128e165f821,DNS - Requests,MM,26.889550000000,$0.07,$1.88,September-25
+CSX,c81616de6f3c2e87e347014b08e57232,Enterprise primary,Zones,6.000000000000,$3.00,$18.00,September-25
+CSX,c81616de6f3c2e87e347014b08e57232,CDN - Data Transfer,TB,0.863683462988,$14.50,$12.52,September-25
+CSX,c81616de6f3c2e87e347014b08e57232,CDN Requests,MM,11.467065000000,$0.13,$1.49,September-25
+CSX,c81616de6f3c2e87e347014b08e57232,DNS - Requests,MM,8.909220000000,$0.07,$0.62,September-25
+CSX,c81616de6f3c2e87e347014b08e57232,Workers standard,MM,0.001709000000,$0.24,$0.00,September-25
+DXP Data Localisation Suite Customer(s) account,2b28343df8e738fb287a1cb5408f43b7,CDN - Data Transfer,TB,0.000000277562,$14.50,$0.00,September-25
+DXP Data Localisation Suite Customer(s) account,2b28343df8e738fb287a1cb5408f43b7,CDN Requests,MM,0.000068000000,$0.13,$0.00,September-25
+DXP Data Localisation Suite Customer(s) account,2b28343df8e738fb287a1cb5408f43b7,DNS - Requests,MM,0.003100000000,$0.07,$0.00,September-25
+DXP Data Localization Suite DevTest,5d97eeb332ac0f178d38ac42c41c466d,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,September-25
+DXP Data Localization Suite DevTest,5d97eeb332ac0f178d38ac42c41c466d,CDN - Data Transfer,TB,0.000009927168,$14.50,$0.00,September-25
+DXP Data Localization Suite DevTest,5d97eeb332ac0f178d38ac42c41c466d,CDN Requests,MM,0.003499000000,$0.13,$0.00,September-25
+DXP Data Localization Suite DevTest,5d97eeb332ac0f178d38ac42c41c466d,DNS - Requests,MM,0.018250000000,$0.07,$0.00,September-25
+DXP PAAS,14c520287c8212acb19190f47544069f,SSL Hostnames,Custom Hostnames,11785.000000000000,$1.50,"$17,677.50",September-25
+DXP PAAS,14c520287c8212acb19190f47544069f,Enterprise primary,Zones,11.000000000000,$3.00,$33.00,September-25
+DXP PAAS,14c520287c8212acb19190f47544069f,CDN - Data Transfer,TB,7.089550474021,$14.50,$102.80,September-25
+DXP PAAS,14c520287c8212acb19190f47544069f,CDN Requests,MM,1012.577294000000,$0.13,$131.64,September-25
+DXP PAAS,14c520287c8212acb19190f47544069f,DNS - Requests,MM,1239.908220000000,$0.07,$86.79,September-25
+DXP PAAS,14c520287c8212acb19190f47544069f,Workers standard,MM,896.978610000000,$0.24,$210.79,September-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,SSL Hostnames,Custom Hostnames,321.000000000000,$1.50,$481.50,September-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,Enterprise primary,Zones,122.000000000000,$3.00,$366.00,September-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,CDN - Data Transfer,TB,0.021551944241,$14.50,$0.31,September-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,CDN Requests,MM,5.601040000000,$0.13,$0.73,September-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,DNS - Requests,MM,27.606640000000,$0.07,$1.93,September-25
+DXP DevTest,1d39e29aacb3f678097dd9d4b64e12b7,Workers standard,MM,0.032230000000,$0.24,$0.01,September-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,SSL Hostnames,Custom Hostnames,5.000000000000,$1.50,$7.50,September-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,Enterprise primary,Zones,22.000000000000,$3.00,$66.00,September-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,CDN - Data Transfer,TB,1.939263665293,$14.50,$28.12,September-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,CDN Requests,MM,72.228598000000,$0.13,$9.39,September-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,DNS - Requests,MM,82.817280000000,$0.07,$5.80,September-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,Workers standard,MM,0.177620000000,$0.24,$0.04,September-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,KV Reads,MM,0.043456000000,$0.26,$0.01,September-25
+DXP PAAS DevTest,796ce9da7bb8d9d3551ae9d30ccb366a,Workers KV writes,MM,0.000309000000,$3.82,$0.00,September-25
+Experimentation App 2,cfc3a4bfdb85aa1be809149dba710b9e,CDN - Data Transfer,TB,0.000000071810,$14.50,$0.00,September-25
+Experimentation App 2,cfc3a4bfdb85aa1be809149dba710b9e,CDN Requests,MM,0.000019000000,$0.13,$0.00,September-25
+Experimentation App 2,cfc3a4bfdb85aa1be809149dba710b9e,DNS - Requests,MM,0.001800000000,$0.07,$0.00,September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,SSL Hostnames,Custom Hostnames,20.000000000000,$1.50,$30.00,September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,Enterprise primary,Zones,77.000000000000,$3.00,$231.00,September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,Load balancer,Load balance,1.000000000000,$60.50,$60.50,September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,CDN - Data Transfer,TB,2543.248366879040,$14.50,"$36,877.10",September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,CDN Requests,MM,201611.146910000000,$0.13,"$26,209.45",September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,DNS - Requests,MM,36453.690000000000,$0.07,"$2,551.76",September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,Workers standard,MM,23168.220000000000,$0.24,"$5,444.53",September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,KV Reads,MM,0.001055000000,$0.26,$0.00,September-25
+Experimentation,98aadb0c3070a5f154cb84dd1c3a14cb,Workers KV writes,MM,0.000056000000,$3.82,$0.00,September-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,Enterprise primary,Zones,3.000000000000,$3.00,$9.00,September-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,CDN - Data Transfer,TB,2.839417363934,$14.50,$41.17,September-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,CDN Requests,MM,32.507432000000,$0.13,$4.23,September-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,DNS - Requests,MM,76.410300000000,$0.07,$5.35,September-25
+Experimentation App DevTest,13d5fe17c8b98bb9a9176877d42a3522,Workers standard,MM,31.960120000000,$0.24,$7.51,September-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,September-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,CDN - Data Transfer,TB,7.108398046580,$14.50,$103.07,September-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,CDN Requests,MM,336.080824000000,$0.13,$43.69,September-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,DNS - Requests,MM,364.546200000000,$0.07,$25.52,September-25
+Experimentation App,7aa1f752234fcc36aca97de62a20fc74,Workers standard,MM,297.071000000000,$0.24,$69.81,September-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,SSL Hostnames,Custom Hostnames,2.000000000000,$1.50,$3.00,September-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,September-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,CDN - Data Transfer,TB,0.000186923590,$14.50,$0.00,September-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,CDN Requests,MM,0.063860000000,$0.13,$0.01,September-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,DNS - Requests,MM,0.034900000000,$0.07,$0.00,September-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,Workers standard,MM,0.055290000000,$0.24,$0.01,September-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,KV Reads,MM,0.048024000000,$0.26,$0.01,September-25
+Experimentation Hack account,c01135e67df4c842f6dc8d3f345d7989,Workers KV writes,MM,0.001622000000,$3.82,$0.01,September-25
+Experimentation Performance Edge Staging,01be8355bb4938473d3180a7dfbe02a3,CDN - Data Transfer,TB,0.000001781107,$14.50,$0.00,September-25
+Experimentation Performance Edge Staging,01be8355bb4938473d3180a7dfbe02a3,CDN Requests,MM,0.001847000000,$0.13,$0.00,September-25
+Experimentation Performance Edge Staging,01be8355bb4938473d3180a7dfbe02a3,DNS - Requests,MM,0.004700000000,$0.07,$0.00,September-25
+Experimentation Performance Edge Staging,01be8355bb4938473d3180a7dfbe02a3,Workers standard,MM,0.001232000000,$0.24,$0.00,September-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,September-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,CDN - Data Transfer,TB,0.667949936223,$14.50,$9.69,September-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,CDN Requests,MM,2.601443000000,$0.13,$0.34,September-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,DNS - Requests,MM,1.937730000000,$0.07,$0.14,September-25
+Experimentation SRE,1d6b2aa7973db5c6a909f23ab666a396,Workers standard,MM,2.689000000000,$0.24,$0.63,September-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,Enterprise primary,Zones,2.000000000000,$3.00,$6.00,September-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,CDN - Data Transfer,TB,21.977437535078,$14.50,$318.67,September-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,CDN Requests,MM,1594.254694000000,$0.13,$207.25,September-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,DNS - Requests,MM,49.262040000000,$0.07,$3.45,September-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,Workers standard,MM,1594.485800000000,$0.24,$374.70,September-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,KV Reads,MM,3278.456710000000,$0.26,$858.96,September-25
+Experimentation Tagger (Production),3cdeb2173e9c0257fe1fd28dc657061d,Workers KV writes,MM,0.046070000000,$3.82,$0.18,September-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,SSL Hostnames,Custom Hostnames,158.000000000000,$1.50,$237.00,September-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,September-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,CDN - Data Transfer,TB,12.110240601568,$14.50,$175.60,September-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,CDN Requests,MM,1022.277387000000,$0.13,$132.90,September-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,DNS - Requests,MM,393.058700000000,$0.07,$27.51,September-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,Workers standard,MM,993.800000000000,$0.24,$233.54,September-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,KV Reads,MM,20.674170000000,$0.26,$5.42,September-25
+Experimentation Performance Edge,e8cfd82ac114c55d7406198eb2d76407,Workers KV writes,MM,4878.682290000000,$3.82,"$18,656.08",September-25
+Find,336bc65e3d41d88d727bba7b65814676,Enterprise primary,Zones,11.000000000000,$3.00,$33.00,September-25
+Find,336bc65e3d41d88d727bba7b65814676,CDN - Data Transfer,TB,27.167730507849,$14.50,$393.93,September-25
+Find,336bc65e3d41d88d727bba7b65814676,CDN Requests,MM,3370.428950000000,$0.13,$438.16,September-25
+Find,336bc65e3d41d88d727bba7b65814676,DNS - Requests,MM,367.196750000000,$0.07,$25.70,September-25
+Find,336bc65e3d41d88d727bba7b65814676,Workers standard,MM,5533.567900000000,$0.24,"$1,300.39",September-25
+Find,336bc65e3d41d88d727bba7b65814676,KV Reads,MM,0.135446000000,$0.26,$0.04,September-25
+Find,336bc65e3d41d88d727bba7b65814676,Workers KV writes,MM,0.006913000000,$3.82,$0.03,September-25
+Managed Services,dbf94c226cacddf0db786cd7557c334d,Enterprise primary,Zones,37.000000000000,$3.00,$111.00,September-25
+Managed Services,dbf94c226cacddf0db786cd7557c334d,CDN - Data Transfer,TB,6.930816463193,$14.50,$100.50,September-25
+Managed Services,dbf94c226cacddf0db786cd7557c334d,CDN Requests,MM,126.070606000000,$0.13,$16.39,September-25
+Managed Services,dbf94c226cacddf0db786cd7557c334d,DNS - Requests,MM,45.679150000000,$0.07,$3.20,September-25
+ODP,1895a1309c9c178cbaa170c8bf4f5c3c,Enterprise primary,Zones,3.000000000000,$3.00,$9.00,September-25
+ODP,1895a1309c9c178cbaa170c8bf4f5c3c,CDN - Data Transfer,TB,0.000000460134,$14.50,$0.00,September-25
+ODP,1895a1309c9c178cbaa170c8bf4f5c3c,CDN Requests,MM,0.000065000000,$0.13,$0.00,September-25
+ODP,1895a1309c9c178cbaa170c8bf4f5c3c,DNS - Requests,MM,74.934450000000,$0.07,$5.25,September-25
+Opal,d5ee1e4e40fd3902f53826ab9275a5c3,Enterprise primary,Zones,1.000000000000,$3.00,$3.00,September-25
+Opal,d5ee1e4e40fd3902f53826ab9275a5c3,CDN - Data Transfer,TB,0.000000003555,$14.50,$0.00,September-25
+Opal,d5ee1e4e40fd3902f53826ab9275a5c3,CDN Requests,MM,0.000006000000,$0.13,$0.00,September-25
+Opal,d5ee1e4e40fd3902f53826ab9275a5c3,DNS - Requests,MM,0.237690000000,$0.07,$0.02,September-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,Enterprise primary,Zones,4.000000000000,$3.00,$12.00,September-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,Load balancer,Load balance,2.000000000000,$60.50,$121.00,September-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,CDN - Data Transfer,TB,0.586184204768,$14.50,$8.50,September-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,CDN Requests,MM,61.882506000000,$0.13,$8.04,September-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,DNS - Requests,MM,17.132400000000,$0.07,$1.20,September-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,Workers standard,MM,0.003610000000,$0.24,$0.00,September-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,KV Reads,MM,0.000175000000,$0.26,$0.00,September-25
+IDX,1a465e7c108b83dfb041b48d46d3e307,Workers KV writes,MM,0.000012000000,$3.82,$0.00,September-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,Enterprise primary,Zones,11.000000000000,$3.00,$33.00,September-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,CDN - Data Transfer,TB,42.103836542809,$14.50,$610.51,September-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,CDN Requests,MM,4061.415236000000,$0.13,$527.98,September-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,DNS - Requests,MM,576.380480000000,$0.07,$40.35,September-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,Workers standard,MM,4053.300000000000,$0.24,$952.53,September-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,KV Reads,MM,4926.484260000000,$0.26,"$1,290.74",September-25
+ProductRecs,2820889e608e05522906d1a389eaf4ab,Workers KV writes,MM,0.026480000000,$3.82,$0.10,September-25
+DXP Customers,704f203b6ac1e0ffb5c6d8b6fc20ba71,SSL Hostnames,Custom Hostnames,14589.000000000000,$1.50,"$21,883.50",September-25
+DXP Customers,704f203b6ac1e0ffb5c6d8b6fc20ba71,Enterprise primary,Zones,12752.000000000000,$3.00,"$38,256.00",September-25
+DXP Customers,704f203b6ac1e0ffb5c6d8b6fc20ba71,DNS - Requests,MM,11473.129600000000,$0.07,$803.12,September-25
+DXP Customers,704f203b6ac1e0ffb5c6d8b6fc20ba71,Workers standard,MM,3.470760000000,$0.24,$0.82,September-25
