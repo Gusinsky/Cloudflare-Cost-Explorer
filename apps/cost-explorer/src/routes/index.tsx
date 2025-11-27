@@ -16,8 +16,11 @@ import {
   type ChartConfig,
 } from '@/components/ui/chart';
 import { AreaChart, Area, CartesianGrid, XAxis, YAxis } from 'recharts';
-import { DollarSign, TrendingUp, Calendar, Settings, X, RefreshCw } from 'lucide-react';
+import { DollarSign, TrendingUp, Calendar, Settings, X, RefreshCw, ChevronDown, Check } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
+import { Checkbox } from '@/components/ui/checkbox';
+import { cn } from '@/lib/utils';
 
 export const Route = createFileRoute('/')({
   component: HomePage,
@@ -108,22 +111,37 @@ function HomePage() {
   // Calculate total cost
   const totalCost = summary?.reduce((acc, item) => acc + item.total_cost, 0) || 0;
 
-  // Prepare chart data - aggregate by date
-  const chartData = metrics?.reduce((acc, item) => {
-    const existing = acc.find((d) => d.date === item.date);
-    if (existing) {
-      existing[item.product] = (existing[item.product] || 0) + item.total_cost;
-    } else {
-      acc.push({
-        date: item.date,
-        [item.product]: item.total_cost,
-      });
-    }
-    return acc;
-  }, [] as any[]) || [];
+  // Format cost with appropriate precision
+  const formatCost = (cost: number): string => {
+    if (cost === 0) return '$0.00';
+    if (cost >= 1) return `$${cost.toFixed(2)}`;
+    if (cost >= 0.01) return `$${cost.toFixed(4)}`;
+    // For very small amounts, show up to 6 decimals, removing trailing zeros
+    return `$${cost.toFixed(6).replace(/\.?0+$/, '')}`;
+  };
 
-  // Get unique products for chart config
-  const products = [...new Set(metrics?.map((m) => m.product) || [])];
+  // Prepare chart data - aggregate by date, filtered by selected products
+  const chartData = metrics
+    ?.filter((item) => selectedProducts.length === 0 || selectedProducts.includes(item.product))
+    ?.reduce((acc, item) => {
+      const existing = acc.find((d) => d.date === item.date);
+      if (existing) {
+        existing[item.product] = (existing[item.product] || 0) + item.total_cost;
+      } else {
+        acc.push({
+          date: item.date,
+          [item.product]: item.total_cost,
+        });
+      }
+      return acc;
+    }, [] as any[]) || [];
+
+  // Get unique products for chart config (filtered)
+  const products = [...new Set(
+    metrics
+      ?.filter((m) => selectedProducts.length === 0 || selectedProducts.includes(m.product))
+      ?.map((m) => m.product) || []
+  )];
   
   const chartConfig: ChartConfig = {
     Workers: {
@@ -237,35 +255,70 @@ function HomePage() {
               <label className="text-sm font-medium mb-2 block">
                 Products {productsLoading && <span className="text-xs text-muted-foreground">(loading...)</span>}
               </label>
-              <Select
-                value={selectedProducts[0] || 'all'}
-                onValueChange={(value) => {
-                  if (value === 'all') {
-                    setSelectedProducts([]);
-                  } else {
-                    setSelectedProducts([value]);
-                  }
-                }}
-                disabled={productsLoading}
-              >
-                <SelectTrigger className="w-[200px]">
-                  <SelectValue placeholder="All Products" />
-                </SelectTrigger>
-                <SelectContent>
-                  <SelectItem value="all">All Products</SelectItem>
-                  {availableProducts && availableProducts.length > 0 ? (
-                    availableProducts.map((product) => (
-                      <SelectItem key={product} value={product}>
-                        {product}
-                      </SelectItem>
-                    ))
-                  ) : !productsLoading ? (
-                    <SelectItem value="no-data" disabled>
-                      {productsError ? 'Error loading products' : 'No products found'}
-                    </SelectItem>
-                  ) : null}
-                </SelectContent>
-              </Select>
+              <Popover>
+                <PopoverTrigger asChild>
+                  <Button
+                    variant="outline"
+                    role="combobox"
+                    className="w-[200px] justify-between"
+                    disabled={productsLoading}
+                  >
+                    {selectedProducts.length === 0
+                      ? 'All Products'
+                      : `${selectedProducts.length} selected`}
+                    <ChevronDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+                  </Button>
+                </PopoverTrigger>
+                <PopoverContent className="w-[200px] p-0">
+                  <div className="max-h-[300px] overflow-y-auto p-1">
+                    <div
+                      className="flex items-center space-x-2 rounded-sm px-2 py-1.5 cursor-pointer hover:bg-accent"
+                      onClick={() => setSelectedProducts([])}
+                    >
+                      <Checkbox
+                        checked={selectedProducts.length === 0}
+                        onCheckedChange={() => setSelectedProducts([])}
+                      />
+                      <label className="text-sm font-medium cursor-pointer flex-1">
+                        All Products
+                      </label>
+                    </div>
+                    {availableProducts && availableProducts.length > 0 ? (
+                      availableProducts.map((product) => (
+                        <div
+                          key={product}
+                          className="flex items-center space-x-2 rounded-sm px-2 py-1.5 cursor-pointer hover:bg-accent"
+                          onClick={() => {
+                            setSelectedProducts((prev) =>
+                              prev.includes(product)
+                                ? prev.filter((p) => p !== product)
+                                : [...prev, product]
+                            );
+                          }}
+                        >
+                          <Checkbox
+                            checked={selectedProducts.includes(product)}
+                            onCheckedChange={(checked) => {
+                              if (checked) {
+                                setSelectedProducts((prev) => [...prev, product]);
+                              } else {
+                                setSelectedProducts((prev) => prev.filter((p) => p !== product));
+                              }
+                            }}
+                          />
+                          <label className="text-sm cursor-pointer flex-1">
+                            {product}
+                          </label>
+                        </div>
+                      ))
+                    ) : !productsLoading ? (
+                      <div className="px-2 py-1.5 text-sm text-muted-foreground">
+                        {productsError ? 'Error loading products' : 'No products found'}
+                      </div>
+                    ) : null}
+                  </div>
+                </PopoverContent>
+              </Popover>
             </div>
           </div>
 
@@ -306,7 +359,7 @@ function HomePage() {
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold">
-              ${summaryLoading ? '...' : totalCost.toFixed(2)}
+              {summaryLoading ? '...' : formatCost(totalCost)}
             </div>
             <p className="text-xs text-muted-foreground">
               {daysInRange} day{daysInRange !== 1 ? 's' : ''} selected
@@ -324,7 +377,7 @@ function HomePage() {
               {summaryLoading ? '...' : summary?.[0]?.product || 'N/A'}
             </div>
             <p className="text-xs text-muted-foreground">
-              ${summary?.[0]?.total_cost.toFixed(2) || '0.00'}
+              {summary?.[0] ? formatCost(summary[0].total_cost) : '$0.00'}
             </p>
           </CardContent>
         </Card>
@@ -370,7 +423,11 @@ function HomePage() {
                   tickFormatter={(value) => format(new Date(value), 'MMM d')}
                 />
                 <YAxis tickFormatter={(value) => `$${value}`} />
-                <ChartTooltip content={<ChartTooltipContent />} />
+                <ChartTooltip 
+                  content={<ChartTooltipContent 
+                    formatter={(value) => `$${typeof value === 'number' ? value.toFixed(6).replace(/\.?0+$/, '') : value}`}
+                  />} 
+                />
                 {products.map((product) => (
                   <Area
                     key={product}
@@ -411,7 +468,7 @@ function HomePage() {
                     />
                     <span className="font-medium">{item.product}</span>
                   </div>
-                  <span className="text-muted-foreground">${item.total_cost.toFixed(2)}</span>
+                  <span className="text-muted-foreground">{formatCost(item.total_cost)}</span>
                 </div>
               ))}
             </div>

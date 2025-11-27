@@ -11,6 +11,15 @@ import {
 import { ArrowUpDown, ArrowUp, ArrowDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
+
+// Format cost with appropriate precision
+function formatCost(cost: number): string {
+  if (cost === 0) return '$0.00';
+  if (cost >= 1) return `$${cost.toFixed(2)}`;
+  if (cost >= 0.01) return `$${cost.toFixed(4)}`;
+  // For very small amounts, show up to 6 decimals, removing trailing zeros
+  return `$${cost.toFixed(6).replace(/\.?0+$/, '')}`;
+}
 import {
   Table,
   TableBody,
@@ -128,19 +137,21 @@ const columns: ColumnDef<CostMetric>[] = [
     header: ({ column }) => {
       const sorted = column.getIsSorted();
       return (
-        <Button
-          variant="ghost"
-          onClick={() => column.toggleSorting(column.getIsSorted() === 'asc')}
-        >
-          Usage
-          {sorted === 'asc' ? (
-            <ArrowUp className="ml-2 h-4 w-4" />
-          ) : sorted === 'desc' ? (
-            <ArrowDown className="ml-2 h-4 w-4" />
-          ) : (
-            <ArrowUpDown className="ml-2 h-4 w-4 opacity-50" />
-          )}
-        </Button>
+        <div className="text-right">
+          <Button
+            variant="ghost"
+            onClick={() => column.toggleSorting(column.getIsSorted() === 'asc')}
+          >
+            Usage
+            {sorted === 'asc' ? (
+              <ArrowUp className="ml-2 h-4 w-4" />
+            ) : sorted === 'desc' ? (
+              <ArrowDown className="ml-2 h-4 w-4" />
+            ) : (
+              <ArrowUpDown className="ml-2 h-4 w-4 opacity-50" />
+            )}
+          </Button>
+        </div>
       );
     },
     cell: ({ row }) => {
@@ -172,11 +183,7 @@ const columns: ColumnDef<CostMetric>[] = [
     },
     cell: ({ row }) => {
       const cost = parseFloat(row.getValue('total_cost'));
-      const formatted = new Intl.NumberFormat('en-US', {
-        style: 'currency',
-        currency: 'USD',
-      }).format(cost);
-      return <div className="text-right font-medium">{formatted}</div>;
+      return <div className="text-right font-medium">{formatCost(cost)}</div>;
     },
   },
 ];
